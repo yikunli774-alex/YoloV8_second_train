@@ -1,0 +1,13 @@
+train: /Users/alexlyk/Desktop/CV/YoloV8_second_training/dataset/train/images
+val: /Users/alexlyk/Desktop/CV/YoloV8_second_training/dataset/valid/images
+test: /Users/alexlyk/Desktop/CV/YoloV8_second_training/dataset/test/images
+
+nc: 19
+names: ['Chimpanzee', 'Elephant', 'Fox', 'Hippopotamous', 'Horse', 'Hyena', 'Kangaroo', 'Lepord', 'Lion', 'Panda', 'Sheep', 'Snow lepord', 'Tiger', 'Wolf', 'dog', 'donkey', 'peacock', 'pig', 'zebra']
+
+roboflow:
+  workspace: wildlife-3zkwg
+  project: wildlife-w1gv3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/wildlife-3zkwg/wildlife-w1gv3/dataset/1
